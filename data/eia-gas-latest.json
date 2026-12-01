@@ -9,8 +9,8 @@
     "url": "https://www.eia.gov/petroleum/gasdiesel/",
     "machine_source": "https://api.eia.gov/bulk/PET.zip"
   },
-  "period_end": "2026-11-23",
-  "retrieved_at": "2026-11-24T21:20:18Z",
+  "period_end": "2026-11-30",
+  "retrieved_at": "2026-12-01T21:25:35Z",
   "status": "fresh",
   "confidence": "high",
   "note": "Weekly reference averages, not a promise of the price at a specific station.",
@@ -23,7 +23,7 @@
         "us",
         "u.s."
       ],
-      "value": 3.785
+      "value": 3.65
     },
     {
       "label": "East Coast",
@@ -31,7 +31,7 @@
       "aliases": [
         "east coast"
       ],
-      "value": 3.705
+      "value": 3.573
     },
     {
       "label": "New England",
@@ -39,7 +39,7 @@
       "aliases": [
         "new england"
       ],
-      "value": 3.924
+      "value": 3.783
     },
     {
       "label": "Central Atlantic",
@@ -47,7 +47,7 @@
       "aliases": [
         "central atlantic"
       ],
-      "value": 4.074
+      "value": 3.936
     },
     {
       "label": "Lower Atlantic",
@@ -55,7 +55,7 @@
       "aliases": [
         "lower atlantic"
       ],
-      "value": 3.42
+      "value": 3.294
     },
     {
       "label": "Midwest",
@@ -63,7 +63,7 @@
       "aliases": [
         "midwest"
       ],
-      "value": 3.476
+      "value": 3.282
     },
     {
       "label": "Gulf Coast",
@@ -71,7 +71,7 @@
       "aliases": [
         "gulf coast"
       ],
-      "value": 3.231
+      "value": 3.173
     },
     {
       "label": "Rocky Mountain",
@@ -80,7 +80,7 @@
         "rocky mountain",
         "rockies"
       ],
-      "value": 3.641
+      "value": 3.501
     },
     {
       "label": "West Coast",
@@ -88,7 +88,7 @@
       "aliases": [
         "west coast"
       ],
-      "value": 4.958
+      "value": 4.845
     },
     {
       "label": "California",
@@ -97,7 +97,7 @@
         "california",
         "ca"
       ],
-      "value": 5.4
+      "value": 5.307
     },
     {
       "label": "Colorado",
@@ -106,7 +106,7 @@
         "colorado",
         "co"
       ],
-      "value": 3.429
+      "value": 3.285
     },
     {
       "label": "Florida",
@@ -115,7 +115,7 @@
         "florida",
         "fl"
       ],
-      "value": 3.498
+      "value": 3.39
     },
     {
       "label": "Massachusetts",
@@ -124,7 +124,7 @@
         "massachusetts",
         "ma"
       ],
-      "value": 3.905
+      "value": 3.768
     },
     {
       "label": "Minnesota",
@@ -133,7 +133,7 @@
         "minnesota",
         "mn"
       ],
-      "value": 3.496
+      "value": 3.325
     },
     {
       "label": "New York",
@@ -142,7 +142,7 @@
         "new york",
         "ny"
       ],
-      "value": 4.098
+      "value": 3.921
     },
     {
       "label": "Ohio",
@@ -151,7 +151,7 @@
         "ohio",
         "oh"
       ],
-      "value": 3.137
+      "value": 2.867
     },
     {
       "label": "Texas",
@@ -160,7 +160,7 @@
         "texas",
         "tx"
       ],
-      "value": 3.146
+      "value": 3.12
     },
     {
       "label": "Washington",
@@ -170,7 +170,7 @@
         "washington",
         "wa"
       ],
-      "value": 4.702
+      "value": 4.568
     },
     {
       "label": "Boston",
@@ -178,7 +178,7 @@
       "aliases": [
         "boston"
       ],
-      "value": 3.926
+      "value": 3.804
     },
     {
       "label": "Chicago",
@@ -186,7 +186,7 @@
       "aliases": [
         "chicago"
       ],
-      "value": 4.145
+      "value": 3.902
     },
     {
       "label": "Cleveland",
@@ -194,7 +194,7 @@
       "aliases": [
         "cleveland"
       ],
-      "value": 3.263
+      "value": 2.963
     },
     {
       "label": "Denver",
@@ -202,7 +202,7 @@
       "aliases": [
         "denver"
       ],
-      "value": 3.306
+      "value": 3.149
     },
     {
       "label": "Houston",
@@ -210,7 +210,7 @@
       "aliases": [
         "houston"
       ],
-      "value": 3.264
+      "value": 3.184
     },
     {
       "label": "Los Angeles",
@@ -219,7 +219,7 @@
         "los angeles",
         "la"
       ],
-      "value": 5.333
+      "value": 5.246
     },
     {
       "label": "Miami",
@@ -227,7 +227,7 @@
       "aliases": [
         "miami"
       ],
-      "value": 3.61
+      "value": 3.536
     },
     {
       "label": "New York City",
@@ -236,7 +236,7 @@
         "new york city",
         "nyc"
       ],
-      "value": 4.028
+      "value": 3.858
     },
     {
       "label": "San Francisco",
@@ -244,7 +244,7 @@
       "aliases": [
         "san francisco"
       ],
-      "value": 5.431
+      "value": 5.377
     },
     {
       "label": "Seattle",
@@ -252,7 +252,7 @@
       "aliases": [
         "seattle"
       ],
-      "value": 4.889
+      "value": 4.777
     }
   ]
 }
